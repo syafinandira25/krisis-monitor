@@ -1,0 +1,6 @@
+{
+  "name": "Krisis Monitor",
+  "description": "Dasbor pemantauan krisis humas di media sosial untuk melacak jumlah mention, sentimen publik, level krisis, dan tren 7 hari terakhir.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
